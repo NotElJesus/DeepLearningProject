@@ -1,0 +1,16 @@
+{
+  "nResamples": 2000,
+  "bootstrapSeed": 42,
+  "nParticipants": 9,
+  "cnnSeeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "differenceDirection": "CNN minus LR",
+  "confidenceLevel": 0.95,
+  "lower": -0.1204880201552431,
+  "upper": 0.011866033232696357
+}
